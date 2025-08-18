@@ -16,7 +16,7 @@ The system itself doesn't come with a leash you can put on your avatar. You will
    * Make sure that the phys bone is allowed to be grabbed.
    * We recommend disabling Posing (this could cause your avatar to be stuck walking).
    * Under "Options > Parameter" make sure you enter "Leash" without the quotes as shown in the screenshot below.
-<img width="755" height="214" alt="image" src="https://github.com/user-attachments/assets/2e91ee68-6e10-4431-864f-5fb1c4800c2a" />
+<img width="755" height="214" alt="2e91ee68-6e10-4431-864f-5fb1c4800c2a" src="https://github.com/user-attachments/assets/e8b8df03-d9fb-4064-adbd-b354abd1b323" />
 
 ## Setting up the Leash system
 1. Add either the "LDS Controller" or the "LDS Controller + Toggle example" to your avatar. _If you don't have VRCFury installed there might be a couple of scripts missing. The ones on the LDS Controller can be removed without issue._
