@@ -26,7 +26,7 @@ The system itself doesn't come with a leash you can put on your avatar. You will
 
 4. On the "LDS Contact Receivers" game object, in the "VRC Position Constraint" in source 0 you also have to put the end point of your leash. The Contact receivers should now jump to the height of your leash endpoint.
 5. Adding a toggle animation: By default the whole "LDS Controller" should be disabled and only enabled locally. In VRCFury this is easily setup and an example has been added in the prefab or create a toggle yourself by enabling "Seperate Local State" and setting it up as the screenshot below.
-<img width="777" height="225" alt="image" src="https://github.com/user-attachments/assets/88aa0499-a2bd-4033-9ebd-fa44516e69c8" />
+<img width="777" height="225" alt="476353967-88aa0499-a2bd-4033-9ebd-fa44516e69c8" src="https://github.com/user-attachments/assets/94e0eb97-3b5d-433c-8872-4d943e588ea5" />
 
 ## Setting up Zero input leash Toggle
 In a couple of situations the colliders stop sending over the distance (for example changing avatar height). In almost all situations this can be solved by toggling the colliders. The app has an option in the settings to do this automatically. To make use of this feature you need to adjust your toggle to use the parameter name "Leash_Enabled". In VRCFury this can be done by enabling "Use Global Parameter" in the options.
@@ -36,10 +36,10 @@ In a couple of situations the colliders stop sending over the distance (for exam
 To add the counter to your collar/leash it is recommended to add a new mesh and material to your collar. The UV of the mesh should take up the whole UV pane in order for the shader to correctly display the counter.
 
 1. Adding the new mesh and setting up the UV like the example below. You can also add a unity Plane and position it correctly on your avatar.
-<img width="1554" height="1591" alt="image" src="https://github.com/user-attachments/assets/d5882d24-80e1-41e7-91bc-2da82a77ee55" />
+<img width="1554" height="1591" alt="d5882d24-80e1-41e7-91bc-2da82a77ee55" src="https://github.com/user-attachments/assets/77f19e5c-637e-4969-9d3b-f66638d051ec" />
 
 2. Creating animations and parameter: The app uses the parameters "timer_hour", "timer_minute" and "timer_second" to set the correct time. You can make an animation controller with 3 blend tree's. For the blend tree's you can create two animations. One for settings the material property to 0 and one where the material property is at 100. This can also be done in VRCFury. The "Counter example" in the unity project has the required setup for the timer. You can drag the Counter parameter in your avatar or copy them elsewhere.
-<img width="781" height="1169" alt="image" src="https://github.com/user-attachments/assets/a3d5ed4f-c083-406e-8af1-2219bf86ad30" />
+<img width="781" height="1169" alt="a3d5ed4f-c083-406e-8af1-2219bf86ad30" src="https://github.com/user-attachments/assets/77bb990c-9bdf-4652-b7dc-a386c924031d" />
 
 ## Finishing up
 
