@@ -4,7 +4,7 @@ The application interface is divided into three main parts, each serving a disti
 ### 1. Information Panel
 This section shows key information about the data the app is receiving and sending out.
 
-<img width="396" height="471" alt="476137002-788aa740-4a7d-418c-ad3e-c0c8fe620482" src="https://github.com/user-attachments/assets/5df4a50f-1cd9-4c60-b158-fd4bfc2ffbd2" />
+<img width="512" height="521" alt="image" src="https://github.com/user-attachments/assets/04e49ec5-12a3-4c86-8278-129680c4dbda" />
 
 From top to bottom and left to right the values are the following
 * Movement data
@@ -30,7 +30,7 @@ From top to bottom and left to right the values are the following
 
 This sections allows the user to control the thresholds and behavior of the leash. 
 
-<img width="405" height="843" alt="476136527-81d075f6-459a-4545-8903-ad670205e70b" src="https://github.com/user-attachments/assets/5c5b8d70-ffc7-4f1f-ac9a-3281f81dba70" />
+<img width="506" height="818" alt="image" src="https://github.com/user-attachments/assets/f4f203f6-90e7-40dd-9995-1401c1f17fe8" />
 
 * Temporarily enable and disable section
    * Temporarily Disable or re-enable the leash feature. This is not meant as a permanent solution for toggling on or off the feature. This should be done in the settings top left.
@@ -50,4 +50,4 @@ This sections allows the user to control the thresholds and behavior of the leas
 
 The central area providers a real time visual representation of the position, ranges and thresholds for the leash. There's also a scale for the amount of leash pull with mapped thresholds and a legend in the top right.
 
-<img width="1000" style="aspect-ratio: 2/1" alt="476139373-a7119536-df5d-4aaa-91ed-35b20ab2ec35" src="https://github.com/user-attachments/assets/dfeade24-0bd6-42fa-aff4-c39aa4fd7565" />
+<img width="3409" height="2086" alt="image" src="https://github.com/user-attachments/assets/0fa21cf7-9c32-4942-8a30-9494002e83eb" />
